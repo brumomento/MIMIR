@@ -1,0 +1,22 @@
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+# outputs and caches
+*.npz
+*.tif
+*.tiff
+*.svs
+thumbs/
+tokens/
+
+# Local model weights and inference results
+checkpoints/
+*.safetensors
+*.pt
+*.pth
+*.bin
+pair/
+stack/
