@@ -1,5 +1,7 @@
 # MIMIR: Multiple Instance Microscopy Image Registration
 
+[Preprint (arXiv:2612.38098)](https://arxiv.org/abs/2612.38098)
+
 <table>
 <tr>
 <td width="60%" valign="top">
@@ -26,8 +28,8 @@ moving + fixed slide
 stack: links chained to an anchor section, with the stack shape prior
 ```
 
-**Checkpoints.** The [MIMIR model repository](https://huggingface.co/rkinakhuc3m/mimir) is currently private.
-If you have access, sign in with `hf auth login` and omit `--model` to download `mimir_stable` automatically.
+**Checkpoints.** Omit `--model` to download `mimir_stable` automatically from
+[Hugging Face](https://huggingface.co/rkinakhuc3m/mimir). The MIMIR checkpoints are public. UNI requires separate access.
 The examples below use a local checkpoint folder containing `config.json` and `model.safetensors`.
 
 ## Installation
@@ -157,15 +159,17 @@ The code licence does not cover the separately distributed model weights or gran
   requires accepting UNI's terms.
 - **Data credits:** the cross-stain fine-tune used HyReCo (Lotz et al., J. Med. Imaging 2023, CC BY-SA 4.0).
 
-If you use MIMIR, please cite:
+If you use MIMIR, please cite our preprint and UNI (Chen et al., Nature Medicine 2024).
 
-```
-@article{kinakh2026mimir,
-  title   = {MIMIR: Self-Supervised Whole-Slide Image Registration in Foundation-Model Feature Space},
+```bibtex
+@misc{kinakh2026mimir,
+  title   = {{MIMIR}: Self-Supervised Whole-Slide Image Registration in Foundation-Model Feature Space},
   author  = {Kinakh, Roman and Felipe, Irene and Real, Francisco X. and Lachowski, Dariusz and Mu{\~n}oz-Barrutia, Arrate},
-  journal = {under review},
-  year    = {2026}
+  year    = {2026},
+  eprint  = {2612.38098},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.CV},
+  doi     = {10.48550/arXiv.2612.38098},
+  url     = {https://arxiv.org/abs/2612.38098}
 }
 ```
-
-and UNI (Chen et al., Nature Medicine 2024).
